@@ -1,0 +1,150 @@
+/* Custom styles for AMR System documentation */
+
+/* Header styling */
+.wy-nav-content {
+    max-width: 1200px !important;
+}
+
+.wy-side-nav-search {
+    background-color: #2980b9;
+}
+
+.wy-side-nav-search > a {
+    color: white;
+}
+
+.wy-side-nav-search > div.version {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Code blocks */
+.highlight {
+    background: #f8f9fa;
+    border-radius: 4px;
+    border-left: 4px solid #2980b9;
+}
+
+.highlight pre {
+    padding: 10px;
+}
+
+/* Tables */
+.rst-content table.docutils {
+    border: 1px solid #e1e4e5;
+}
+
+.rst-content table.docutils th {
+    background-color: #2980b9;
+    color: white;
+}
+
+.rst-content table.docutils td, .rst-content table.docutils th {
+    border: 1px solid #e1e4e5;
+    padding: 8px;
+}
+
+/* Admonitions */
+.rst-content .admonition {
+    border-radius: 4px;
+}
+
+.rst-content .admonition.note {
+    border-left-color: #2980b9;
+}
+
+.rst-content .admonition.warning {
+    border-left-color: #f39c12;
+}
+
+.rst-content .admonition.tip {
+    border-left-color: #27ae60;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 6px 12px;
+    margin: 5px;
+    background: #2980b9;
+    color: white;
+    border-radius: 4px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #1c5a7a;
+    color: white;
+    text-decoration: none;
+}
+
+/* Badges */
+.badge {
+    display: inline-block;
+    padding: 3px 7px;
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 1;
+    color: white;
+    background-color: #2980b9;
+    border-radius: 10px;
+    margin: 2px;
+}
+
+/* Images */
+.rst-content img {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 5px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Navigation */
+.wy-menu-vertical li.current a {
+    border-right: 3px solid #2980b9;
+}
+
+/* Footer */
+.footer {
+    margin-top: 20px;
+    padding: 20px;
+    background: #f8f9fa;
+    border-top: 1px solid #e1e4e5;
+    text-align: center;
+}
+
+.footer a {
+    color: #2980b9;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .wy-nav-content-wrap {
+        margin-left: 0;
+    }
+    
+    .wy-nav-side {
+        width: 300px;
+    }
+    
+    .wy-nav-content {
+        padding: 20px;
+    }
+}
+
+/* Print styles */
+@media print {
+    .wy-nav-side, .wy-nav-top {
+        display: none;
+    }
+    
+    .wy-nav-content-wrap {
+        margin-left: 0;
+    }
+    
+    .footer {
+        display: none;
+    }
+}

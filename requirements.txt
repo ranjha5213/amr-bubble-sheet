@@ -1,0 +1,23 @@
+# Core Dependencies
+numpy>=1.21.0
+pandas>=1.3.0
+opencv-python>=4.5.5.64
+Pillow>=9.0.0
+pytesseract>=0.3.8
+imutils>=0.5.4
+scipy>=1.7.0
+reportlab>=3.6.0
+
+# Database
+sqlite3
+
+# For SMS Integration (Optional)
+twilio>=7.0.0
+phonenumbers>=8.12.0
+
+# For Web Interface (Optional)
+flask>=2.0.0
+flask-sqlalchemy>=2.5.0
+
+# Development
+python-dotenv>=0.19.0

@@ -1,0 +1,169 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-*
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+amr_system.db
+
+# Project specific output directories
+amr_results/
+backups/
+exports/
+debug_output/
+temp/
+tmp/
+
+# Images and PDFs (exclude only processed/generated, keep originals)
+amr_results/processed/
+amr_results/scanned/processed_*
+amr_results/debug/
+amr_results/sheets/*.pdf
+!amr_results/sheets/templates/
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/settings.json
+.vscode/launch.json
+
+# OS generated files
+.DS_Store?
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Sample data (keep only in source control)
+!sample_data/
+sample_data/*.jpg
+sample_data/*.png
+
+# Test output
+test_output/
+coverage/
+htmlcov/
+.coverage
+.coverage.*
+.pytest_cache/
+.mypy_cache/
+
+# Documentation
+docs/_build/
+docs/build/
+
+# Docker
+.dockerignore
+Dockerfile
+docker-compose.yml
+
+# Package management
+Pipfile
+Pipfile.lock
+poetry.lock
+pyproject.toml
+
+# Unit test / coverage reports
+.coverage
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Translations
+*.mo
+*.pot
+
+# IPython Notebook checkpoints
+.ipynb_checkpoints
+
+# Temporary files
+*.tmp
+*.temp
+
+# Secrets
+secrets.py
+config_secret.py
+*.key
+*.pem
+*.crt
+
+# Backup files
+*.bak
+*.backup
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# Project specific exceptions
+!amr_system.db.sample
+!sample_data/original/
+!templates/
